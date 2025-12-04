@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cozy Cooks - Resep Korea Sesuai Bahan Anda</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Your Cozy Cooks 🍜</h1>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Temukan Resep Korea Sesuai Bahan Anda!</h2>
+            <p>Pilih bahan yang Anda miliki, dan biarkan kami menemukan hidangan Korea yang sempurna untuk Anda.</p>
+            <button id="bahan-button">Pilih Bahan ➡️</button>
+        </section>
+
+        <section id="ingredients-section" class="hidden">
+            <h3>Pilih Bahan yang Tersedia:</h3>
+            <div id="ingredients-container" class="ingredient-grid">
+                </div>
+            <button id="find-recipes-button" class="action-button" disabled>Cari Resep 🔍</button>
+        </section>
+
+        <section id="recipes-section" class="hidden">
+            <h3>Resep yang Cocok untuk Anda:</h3>
+            <div id="recipes-container" class="recipe-grid">
+                </div>
+        </section>
+
+        <section id="no-recipes-section" class="hidden">
+            <h3>Oops! Belum Ada Resep 😔</h3>
+            <p>Sepertinya tidak ada resep yang cocok dengan bahan yang Anda pilih. Coba pilih bahan lain!</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Your Cozy Cooks. Happy Cooking!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

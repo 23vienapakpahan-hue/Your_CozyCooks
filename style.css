@@ -1,0 +1,218 @@
+/* Palet Warna Cokelat (Coffee/Krem) */
+:root {
+    --color-primary: #8B4513; /* Saddle Brown - Cokelat Tua */
+    --color-secondary: #D2B48C; /* Tan - Cokelat Sedang/Krem */
+    --color-accent: #A0522D; /* Sienna - Cokelat Kemerahan */
+    --color-background: #F5F5DC; /* Beige - Krem Terang */
+    --color-text: #333333; /* Abu-abu Gelap */
+    --color-light-text: #FFFFFF;
+    --color-hover: #6B340F;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--color-primary);
+    color: var(--color-light-text);
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Bagian Hero --- */
+.hero {
+    background-color: var(--color-secondary);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: var(--color-primary);
+}
+
+#bahan-button {
+    background-color: var(--color-accent);
+    color: var(--color-light-text);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s;
+    margin-top: 20px;
+}
+
+#bahan-button:hover {
+    background-color: var(--color-hover);
+    transform: translateY(-2px);
+}
+
+/* --- Bagian Bahan --- */
+#ingredients-section, #recipes-section {
+    margin-top: 30px;
+    background-color: var(--color-light-text);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+#ingredients-section h3, #recipes-section h3 {
+    color: var(--color-primary);
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.8rem;
+}
+
+.ingredient-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.ingredient-item {
+    background-color: #F8F8F8;
+    border: 2px solid var(--color-secondary);
+    border-radius: 30px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-weight: 600;
+    user-select: none;
+}
+
+.ingredient-item:hover {
+    background-color: #E8E8E8;
+    transform: scale(1.03);
+}
+
+.ingredient-item.selected {
+    background-color: var(--color-accent);
+    color: var(--color-light-text);
+    border-color: var(--color-accent);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.action-button {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 30px auto 0;
+    background-color: var(--color-primary);
+    color: var(--color-light-text);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.action-button:hover {
+    background-color: var(--color-hover);
+}
+
+.action-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* --- Bagian Resep --- */
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.recipe-card {
+    background-color: var(--color-background);
+    border: 1px solid var(--color-secondary);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.recipe-card h4 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+.recipe-card p {
+    margin-bottom: 15px;
+}
+
+.recipe-card ul {
+    list-style-type: '🍚 ';
+    padding-left: 20px;
+}
+
+/* --- Bagian Lain --- */
+.hidden {
+    display: none;
+}
+
+#no-recipes-section {
+    text-align: center;
+    padding: 40px;
+    border: 2px dashed var(--color-accent);
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    background-color: var(--color-primary);
+    color: var(--color-light-text);
+    font-size: 0.9rem;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .logo h1 {
+        font-size: 2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+    
+    .hero, #ingredients-section, #recipes-section {
+        padding: 20px;
+    }
+}
